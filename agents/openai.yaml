@@ -1,0 +1,4 @@
+interface:
+  display_name: "AXE Visual Taste System"
+  short_description: "Precise experimental design direction and critique"
+  default_prompt: "Use $axe-visual-taste-system to direct or critique this visual design."
