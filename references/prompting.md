@@ -1,16 +1,5 @@
-# Image-generation prompting
+# Image generation, photographic direction and editing
 
-Control in this order: `subject → composition → scale → material → light → color roles → typographic space → background → texture → negative constraints`.
+Composition-first prompt: semantic subject and role → camera/angle/lens if useful → crop/framing/scale → physical or intentionally fictional material → source/direction of light → color roles → text-safe area and content → environment/texture → aspect/pixel deliverable → task-specific exclusions. Use observable constraints over adjective stacking. Generate text-free layout asset when exact typography can be overlaid reliably; preserve requested text/brand fidelity. Photo style is a choice (documentary, editorial, macro, flash, studio, candid), not a default filter.
 
-```text
-[subject and semantic role], [camera and composition], [dominant scale and crop],
-[material behavior], [lighting], [limited color roles], [text-safe zones],
-[background], [controlled detail], [format].
-Avoid: [task-specific clichés, unwanted objects, false materials, text artifacts, clutter].
-```
-
-For space, specify human scale, site relationship, construction, sightline, weather, and realism. For posters, generate text-safe image space rather than unreliable embedded typography unless exact text generation is supported.
-
-During revision, lock approved decisions and change only named variables. Prefer one or two per pass: scale, crop, viewpoint, material, light, palette, density, or background. Never silently add objects.
-
-Relevant negative defaults: no generic cyberpunk city, holographic HUD, robot, circuit brain, random icons, stickers, excessive glow, purple-blue gradient by default, stock smile, fake metal, illegible type, clutter, childish anthropomorphism, or black-and-gold luxury shorthand.
+For image edits read integrity. Describe approved source and exact lock list first, then target delta and mask or affected area. For upscaling prefer faithful detail restoration, avoid inventing facts or changing composition. If source dimensions differ from requested output, preserve aspect ratio unless crop/pad is authorized. For image generation provide one direction with exact hierarchy; alternative prompts only when asked. Check artifact, anatomy when relevant, text accuracy, geometry, unwanted objects, material behavior, perspective, crop and color. If generation method cannot guarantee pixel-lock, disclose uncertainty and use less destructive method if available.
