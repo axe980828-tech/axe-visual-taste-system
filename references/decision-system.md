@@ -1,26 +1,20 @@
-# Decision system
+# Decision system — v2
 
-## Invariants
+## Classification
+Distinguish four layers: (A) required invariants (legibility, task success, rights, correct content, preservation); (B) reusable strategies (hierarchy, rhythm, visual grouping, coherence, semantic relation); (C) personal preferences (profile); (D) project vocabulary, trend or one-off evidence. Only A can hard-block work independently of context. Neither high polish nor brand loyalty overrides a failed invariant.
 
-1. One communicable concept that translates into an action: crop, reveal, repeat, transform, suspend, collect, route, frame, or index.
-2. A decisive first, second, and third read.
-3. Bold proportion rather than abundant decoration.
-4. Micro-information as an aligned, useful system.
-5. Controlled density; quiet and dense work are both valid.
-6. Material credibility under light, scale, touch, and construction.
-7. One controlled anomaly that sharpens the concept.
-8. Semantic poetry rather than mood filters.
-9. Engineered humanity: precision may coexist with humor, softness, nature, imperfection, or emotion.
-10. Systemic extension across formats, states, distances, and touchpoints.
+## Trade-off table
+| Conflict | Resolution | Verification |
+|---|---|---|
+| Small type vs readability | preserve legibility; increase title/body scale contrast elsewhere | actual reading distance or resize |
+| Asymmetry vs reliable scanning | prefer task path and semantic grouping | first-click or eye-path review |
+| Color restraint vs data accuracy | assign categorical/state roles and redundant cues; expand palette as needed | grayscale and labels |
+| Real material vs speculative scene | choose physically coherent behavior or explicitly speculative depiction | light test, geometry check |
+| Strong concept vs content volume | clarify content, use progressive disclosure or structure; don't bury requirements | find critical item in target view |
+| Visual novelty vs consistency | reserve novelty for a meaningful focal device; recurring patterns remain predictable | cross-format and state proof |
+| Personal taste vs locked edit | lock wins; isolate requested changes | before/after comparison |
 
-## Trade-offs
+For every exception record: rule, context, higher-priority requirement, decision, tradeoff, verification. Use reversible exploration where uncertainty is high. If two mandatory constraints cannot both hold, request user decision; never silently relax a lock.
 
-- More striking vs more exact: choose exact unless the striking move is conceptually smarter and controlled.
-- More minimal vs more informative: retain needed meaning and navigation; organize rather than erase.
-- Consistency vs adaptation: preserve grammar, not identical layouts.
-- Art vs communication: retain ambiguity only where it does not damage the required message or action.
-- Personal taste vs brief: preserve purpose, audience, accessibility, and production; adapt the vocabulary.
-
-## Iteration
-
-Change the smallest variable explaining the failure: concept/content → hero/scale → grid/crop/margins → type/density → material/imagery → color roles → effects. Do not restart a viable direction for one weak variable. Do not polish a direction whose concept or hierarchy is wrong.
+## Variable-level iteration
+Fix concept/content before scale, grid/crop, type, imagery/material, color roles, micro-detail, effects. Change the smallest set explaining the defect; preserve approved decisions. Novelty comes from a meaningful change in scale, proportion, crop, relation, sequence, material or behavior—not an obligatory ornament. Multiple focal points and a symmetrical composition are valid when the purpose supports them. Stable grammar can generate diverse artifacts without identical layouts.
