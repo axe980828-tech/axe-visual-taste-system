@@ -1,24 +1,21 @@
 # Critique and approval
 
-| Dimension | Weight | Test |
-|---|---:|---|
-| Concept | 20 | One sentence and translatable into form? |
-| Composition | 20 | Decisive first/second/third read? |
-| Typography | 15 | Deliberate scale, measure, spacing, alignment? |
-| Color | 10 | Every color has a role? |
-| Material / imagery | 10 | Credible in light, scale, and context? |
-| Detail | 10 | Exact edges, margins, rhythm, micro-info? |
-| Originality | 10 | Avoids templates while serving the brief? |
-| Restraint | 5 | Stops at the right moment? |
+## Gates (non-compensable)
+G1 brief/content correctness and functional task;
+G2 approved locks, scope and output dimensions;
+G3 relevant legibility/accessibility/safety;
+G4 material/production claims and feasibility truthfulness;
+G5 rights/privacy/source provenance; no unauthorized assets.
+For each use PASS / FAIL / UNVERIFIED / NA with supporting observation. NA requires rationale. Any FAIL blocks release; UNVERIFIED on essential gate makes a candidate provisional. Never offset a broken gate with a high subjective score.
 
-Below 75: redesign. 75–79: not ready. 80–84: usable. 85–89: strong. 90–94: aligned. 95+: exceptional. A total never overrides a fatal functional flaw.
+## Optional qualitative score (when useful)
+Rate concept 20, hierarchy/composition 20, typography 15, color roles 10, material/imagery 10, details 10, meaningful novelty 10, restraint 5. For each rate 0–4 (0 absent, 1 weak, 2 functional, 3 strong, 4 exceptional) with evidence. Mark unobservable dimensions unscored and report coverage, not a fabricated /100. Normalize only if comparable coverage; do not treat score as user approval. Compare candidates using same criteria and medium.
 
-Use `KEEP / REMOVE / MODIFY / ADD / PRIORITY`. For each issue, name the variable, evidence, desired change, and category: concept, system, execution, or production.
-
-- “More premium”: remove noise; shrink secondary type; increase scale contrast; tighten margins; reduce colors; improve fidelity; remove obvious effects.
-- “Too ordinary”: preserve structure and add one anomaly via scale, crop, framing, material, or color relationship.
-- “Too simple”: add useful information, typographic detail, secondary composition, or material nuance.
-- “Too full”: remove decoration, then secondary colors, then edit micro-information. Do not shrink everything equally.
-- “More refined”: inspect 2/4/8/16/32-level spacing, baseline, optical alignment, edge treatment, metrics, and material transitions.
-
-If three unjustified risks appear—uniformly large type, many icons, large radii, gradients, glows, decoration, centered composition, flat hierarchy, obvious style keywords, vague concept—restart the structure.
+## Diagnose
+KEEP / REMOVE / MODIFY / ADD / PRIORITY. State visual location, variable, evidence, impact, smallest fix and verification. Distinguish blocker, major, minor; prefer one to three high-impact changes per pass. Add only useful function or semantic expression.
+- “高级” → locate clutter, scale issues, material inconsistency or imprecise alignment; don't default to black/gold.
+- “太普通” → preserve viable grammar, test a meaningful deviation.
+- “太简单” → check missing information/texture/context; add only what it lacks.
+- “太满” → remove decorative competition, preserve information, use groups and spacing.
+- “再精致” → optical alignment, spacing, CJK/Latin, edge transitions.
+If requested, compare A/B with one variable changed; record criteria before comparison. No automatic rejection merely for centered grids, round cards, glow or gradients when they are justified.
