@@ -1,0 +1,31 @@
+{
+  "mode": "revise",
+  "profile": "axe",
+  "locked": ["aspect", "hollow_geometry"],
+  "changes": ["night_lighting", "side_light"],
+  "conditional": ["exposure"],
+  "unknown": ["original_dimensions"],
+  "observations": {
+    "aspect": {"status": "UNVERIFIED", "evidence": "Source image not supplied."},
+    "hollow_geometry": {"status": "UNVERIFIED", "evidence": "Source and output not supplied."}
+  },
+  "conditional_observations": {
+    "exposure": {"status": "NA", "evidence": "No edit yet."}
+  },
+  "gates": {
+    "G1": {"status": "UNVERIFIED", "evidence": "No output produced."},
+    "G2": {"status": "UNVERIFIED", "evidence": "No comparison available."},
+    "G3": {"status": "NA", "evidence": "No user-interface or text in this hypothetical rendering."},
+    "G4": {"status": "UNVERIFIED", "evidence": "Light direction not measured."},
+    "G5": {"status": "PASS", "evidence": "Synthetic plan only; no source imagery distributed."}
+  },
+  "exceptions": [
+    {"rule": "4K output", "higher_priority": "preserve original aspect", "decision": "Confirm exact dimensions if UHD conflicts with aspect.", "verification": "Inspect original pixel dimensions."}
+  ],
+  "requested_checks": ["before_after", "output_resolution"],
+  "results": {
+    "before_after": {"status": "UNVERIFIED", "evidence": "Source and edited image missing."},
+    "output_resolution": {"status": "UNVERIFIED", "evidence": "File not yet exported."}
+  },
+  "proposed_release": "provisional"
+}
