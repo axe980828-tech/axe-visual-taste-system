@@ -1,33 +1,13 @@
 # Synthetic examples
 
-## Exhibition
+**1. Experimental culture poster:** conceptual verb compress; one folded industrial volume crops through a strict grid. Acid accent indexes actual sections; no fake barcode. Date/place legible at intended scale. For softer audience, switch material and palette while preserving compression grammar.
 
-**CONCEPT:** Make invisible urban water circulation visible as one continuous line changing state across the exhibition.
+**2. Utility UI:** maintenance dashboard with alert status, tasks, search and filters. Readability and keyboard flow win over tiny labels and minimalism. Status has text/icon alongside color; empty, error and loading states. A brand accent only emphasizes selection or action. Test responsive and keyboard states.
 
-**SYSTEM:** Quiet white field; one oversized translucent route; condensed display type with neutral readable text; blue-gray base and mineral-orange indexing; numbered captions; frosted, reflective, and wet surfaces used by meaning.
+**3. Quiet environmental exhibition:** a line changes physical state through three zones. White or natural substrate, measured colors, illustrated flow and accessible labels. Identity and navigation share logic but not identical layout.
 
-**ANOMALY:** The line becomes a full-scale illuminated threshold once.
+**4. Local spatial render edit:** source frame and hollow ring are locked. Convert to night; add warm lateral glow and subordinate building lights. No front-facing emissive band or shifted object. Before/after prove silhouette and landmarks; if no mask or source, mark verification unknown.
 
-**ADAPTATION:** Poster crops it; map uses it literally; labels inherit its numbers; motion follows flow; merchandise uses fragments.
+**5. Generative identity:** parameterized repetition controlled by input intensity, clamped range, fixed type and layout grammar; seeded export and static fallback. Performance and readability tested at extremes.
 
-**CONSTRAINTS:** No droplets, wave icons, random eco illustration, or aqua gradients.
-
-## UI critique
-
-**KEEP:** search-first workflow and neutral base. **REMOVE:** glass cards behind every section. **MODIFY:** radii 24→8; create a 4:1 title/body contrast; align filters to results; reserve accent for state/action. **ADD:** one data-summary module that clarifies the dataset. **PRIORITY:** hierarchy, grid, color roles.
-
-## Prompt
-
-```text
-A folded aluminum ribbon acting as a cultural-event symbol, white editorial poster,
-occupying 48% and cropped at lower right, low oblique camera, credible brushed grain,
-hard daylight from upper left, black and warm white with acid yellow only for indexing,
-generous text-safe space at upper left, subtle paper tooth, vertical 4:5.
-Avoid: cyberpunk city, HUD, chrome type, random arrows, stickers, glow, extra objects, generated text.
-```
-
-## Evidence classification
-
-- Decisive hero plus small metadata repeated across UI, decks, posters, and installations → stable principle.
-- Violet suede and warm sand in one hospitality campaign → project language.
-- A saved star reference → one-off; not a general preference.
+**6. Critique:** a centered poster is intentional because the piece is a symmetric emblem. Keep structure; replace fake decorative metadata with required information, verify small labels at target viewing distance.
