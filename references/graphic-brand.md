@@ -1,0 +1,9 @@
+# Graphic, editorial, brand and wayfinding
+
+- Define content hierarchy from required information; allocate density by reading sequence and format. Distinguish display expression from readable information. Use modular or editorial grids, useful captions, crop, strong proportions and negative space; not mandatory asymmetry or tiny text.
+- Identity: define invariant primitives, type roles, spatial behavior, color roles, image/crop rules, permitted variations and misuse. Test recognition without logo across poster, portrait social, widescreen, packaging, ticket and environmental graphic. Keep grammar, not identical arrangement. Verify minimum size, monochrome, contrast, and localized long copy.
+- Poster: establish glance target, second read and details. At intended distance proof event name, time/place, mandatory marks and CTA; ensure no arbitrary micro-info. For print specify trim/bleed, color profile, resolution and substrate with printer; don't assume fixed values.
+- Editorial: align pages/spreads, captions, running info, folios and baseline; rule or spacing distinguishes content roles. Proof actual print scale, long titles, CJK/Latin line breaks, and contrast.
+- Information diagrams: show exact process, units, order and causal connections; align peers and minimize crossings. Distinguish data from illustration; accessible text labels and arrows. Natural/education content can be quiet and warm, not forced chrome/neon; do not conflate style with meaning.
+- Wayfinding: account for route decisions, approach distance, landmarks, bilingual naming, consistent symbols, accessible entry. Separate branding from navigation and required safety notices. Test map-to-place and reverse route.
+- Consumer and hospitality: allow warmth, graphic humor and tactile form without default cartoon faces. Test packaging information/licensing and physical folds.
