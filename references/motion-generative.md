@@ -1,0 +1,7 @@
+# Motion and generative design
+
+Specify why motion exists: state transition, temporal explanation, identity, ambient experience or interaction. Choose a rule (repetition, accumulation, flow, deformation, oscillation, stochastic field) tied to semantic concept. Establish timing phases (rest, anticipation if needed, action, settle), rhythm, easing and continuity. Interface motion supports task and reduced-motion; no unnecessary looping or blocking actions. For motion graphics test readable hold time, safe area, text legibility and loop seams.
+
+Generative project / TouchDesigner: define inputs → mapping/normalization → state/behavior → geometry/material/compositing → output. Record seed if stochastic, parameter ranges, units, defaults, clamp, update rate and fallback when sensor/audio/input fails. Keep variable separation: invariant geometry/style vs controllable motion and variance. Use representative static keyframes and trajectory proofs; audio-driven behavior should be mapped to appropriate features, not arbitrary every-beat flashes. Avoid harmful flashing or visually nauseating effect; provide low-motion variant.
+
+Test minimum/maximum parameter values, long-run stability, frame rate at target hardware/resolution, input loss, loop reset, reproducible seed and capture settings. For projection/site installation test ambient light, viewing distance and operator controls. Do not claim realtime performance unless measured.
